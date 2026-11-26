@@ -2,7 +2,7 @@
 
 [![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/new/template/wechat?referralCode=sLjDXb&utm_medium=integration&utm_source=button&utm_campaign=wechat)
 
-CowAgent, the project formerly called ChatGPT-on-WeChat, is an open-source AI assistant and agent. It chats, plans tasks, runs tools and skills, remembers what you tell it, and answers you in a web console or on the messaging apps you already use: WeChat, Feishu, DingTalk, WeCom, Telegram, Slack and Discord. It works with OpenAI, Claude, DeepSeek, Gemini, Qwen, Kimi, GLM and any OpenAI-compatible API. This template runs CowAgent 2.2.2 on Railway as one service, behind a generated password, with a volume that keeps its settings, memory and chats across redeploys.
+CowAgent, the project formerly called ChatGPT-on-WeChat, is an open-source AI assistant and agent. It chats, plans tasks, runs tools and skills, remembers what you tell it, and answers you in a web console or on the messaging apps you already use: WeChat, Feishu, DingTalk, WeCom, Telegram, Slack and Discord. It works with OpenAI, Claude, DeepSeek, Gemini, Qwen, Kimi, GLM and any OpenAI-compatible API. This template runs CowAgent 2.3.0 on Railway as one service, behind a generated password, with a volume that keeps its settings, memory and chats across redeploys.
 
 This is a community template, not made or supported by the CowAgent project. It is not affiliated with Tencent, WeChat or OpenAI.
 
@@ -46,7 +46,7 @@ The web console and the agent run in one container on your Railway domain. Nothi
 - **Keep `WEB_PASSWORD` set.** CowAgent only listens publicly while a password is set; with it empty the service stays private and Railway's healthcheck fails.
 - **Login lockout:** after repeated wrong passwords CowAgent locks the login for a while. All visitors arrive through Railway's proxy, so the lock applies to everyone for that time.
 - **Language:** `COW_LANG=auto` picks the language by itself and may choose Chinese. Set `en` or `zh` to fix it.
-- **Image:** upstream's `zhayujie/chatgpt-on-wechat:2.2.2`, pinned and unmodified.
+- **Image:** upstream's `zhayujie/chatgpt-on-wechat:2.3.0`, pinned and unmodified.
 
 ## Why Deploy ChatGPT-on-WeChat (CowAgent) on Railway?
 
